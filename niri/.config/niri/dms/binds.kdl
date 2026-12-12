@@ -128,6 +128,5 @@ binds {
     Mod+Shift+E { quit; }
     Super+Return hotkey-overlay-title="Open Terminal" { spawn "kitty"; }
     Mod+D repeat=false { toggle-overview; }
-    Mod+Shift+Slash { show-hotkey-overlay; }
     Mod+Tab repeat=false { toggle-overview; }
 }
