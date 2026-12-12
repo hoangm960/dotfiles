@@ -6,7 +6,19 @@ return {
 	},
 	cmd = "Trouble",
 	keys = {
-		{ "<leader>tt", "<cmd>Trouble diagnostics toggle<CR>", desc = "[T]oggle [T]rouble" },
-		{ "<leader>tc", "<cmd>Trouble diagnostics toggle filter.buf=0<CR>", desc = "[T]rouble [C]urrent" },
+		{
+			"<leader>tt",
+			function()
+				Snacks.picker.diagnostics()
+			end,
+			desc = "[T]rouble [T]oggle diagnostics (workspace)",
+		},
+		{
+			"<leader>tc",
+			function()
+				Snacks.picker.diagnostics_buffer()
+			end,
+			desc = "[T]rouble [C]urrent buffer diagnostics",
+		},
 	},
 }
