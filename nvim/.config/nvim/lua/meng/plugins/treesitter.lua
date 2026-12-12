@@ -2,7 +2,7 @@ return {
 	{
 		"nvim-treesitter/nvim-treesitter",
 		branch = "main",
-		event = { "BufReadPre", "BufNewFile" },
+		lazy = false,
 		dependencies = {
 			"RRethy/nvim-treesitter-endwise",
 		},
@@ -10,46 +10,40 @@ return {
 		config = function()
 			local treesitter = require("nvim-treesitter")
 
-			treesitter.setup({
-				auto_install = true,
-				sync_install = false,
-				highlight = {
-					enable = true,
-				},
-				indent = { enable = true },
+			treesitter.setup()
 
-				ensure_installed = {
-					"json",
-					"javascript",
-					"typescript",
-					"tsx",
-					"yaml",
-					"html",
-					"css",
-					"python",
-					"markdown",
-					"markdown_inline",
-					"bash",
-					"lua",
-					"vim",
-					"gitignore",
-					"vimdoc",
-					"ruby",
-					"embedded_template",
-				},
-				incremental_selection = {
-					enable = true,
-					keymaps = {
-						init_selection = "<leader>b",
-						node_incremental = "<leader>b",
-						scope_incremental = false,
-					},
-				},
-				additional_vim_regex_highlighting = false,
-				endwise = {
-					enable = true,
-				},
+			treesitter.install({
+				"json",
+				"javascript",
+				"typescript",
+				"tsx",
+				"yaml",
+				"html",
+				"css",
+				"python",
+				"markdown",
+				"markdown_inline",
+				"bash",
+				"lua",
+				"vim",
+				"gitignore",
+				"vimdoc",
+				"ruby",
+				"embedded_template",
+				"regex",
 			})
+
+			vim.api.nvim_create_autocmd("FileType", {
+				group = vim.api.nvim_create_augroup("meng-treesitter", { clear = true }),
+				callback = function(ev)
+					if pcall(vim.treesitter.start, ev.buf) then
+						vim.bo[ev.buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+					end
+				end,
+			})
+
+			vim.keymap.set("n", "<leader>b", "van", { remap = true, silent = true, desc = "Init treesitter selection" })
+			vim.keymap.set("x", "<leader>b", "an", { remap = true, silent = true, desc = "Increment treesitter selection" })
 		end,
 	},
 	{
