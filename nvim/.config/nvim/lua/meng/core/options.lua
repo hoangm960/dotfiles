@@ -6,40 +6,41 @@ vim.g.loaded_python3_provider = 0
 vim.g.loaded_ruby_provider = 0
 vim.g.loaded_node_provider = 0
 
+local o = vim.o
 local opt = vim.opt
 
-opt.relativenumber = true
-opt.number = true
+o.relativenumber = true
+o.number = true
 
-opt.tabstop = 4
-opt.softtabstop = 4
-opt.shiftwidth = 4
-opt.expandtab = true
-opt.autoindent = true
-opt.smartindent = true
-opt.wrap = true
+o.tabstop = 4
+o.softtabstop = 4
+o.shiftwidth = 4
+o.expandtab = true
+o.autoindent = true
+o.smartindent = true
+o.wrap = true
 
-opt.swapfile = false
-opt.backup = false
-opt.undofile = true
-opt.autoread = true
-opt.updatetime = 50
+o.swapfile = false
+o.backup = false
+o.undofile = true
+o.autoread = true
+o.updatetime = 50
 
-opt.incsearch = true
-opt.hlsearch = true
-opt.inccommand = "split"
-opt.ignorecase = true
-opt.smartcase = true
+o.incsearch = true
+o.hlsearch = true
+o.inccommand = "split"
+o.ignorecase = true
+o.smartcase = true
 
-opt.termguicolors = true
-opt.background = "dark"
-opt.scrolloff = 8
-opt.signcolumn = "yes"
-opt.mouse = "a"
+o.termguicolors = true
+o.background = "dark"
+o.scrolloff = 8
+o.signcolumn = "yes"
+o.mouse = "a"
 
-opt.splitright = true
-opt.splitbelow = true
-opt.sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions"
+o.splitright = true
+o.splitbelow = true
+o.sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions"
 
 opt.clipboard:append("unnamedplus")
 opt.isfname:append("@-@")
