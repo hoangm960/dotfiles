@@ -3,6 +3,7 @@ return {
 	name = "catppuccin",
 	priority = 1000,
 	opts = {
+		auto_integrations = false,
 		term_colors = true,
 		transparent_background = true,
 		dim_inactive = {
@@ -12,13 +13,18 @@ return {
 		},
 		integrations = {
 			blink_cmp = true,
+			flash = true,
 			gitsigns = true,
 			treesitter = true,
+			treesitter_context = true,
 			harpoon = true,
+			lsp_trouble = true,
 			telescope = true,
 			mason = true,
 			noice = true,
 			notify = true,
+			render_markdown = true,
+			snacks = true,
 			which_key = true,
 			fidget = true,
 			native_lsp = {
