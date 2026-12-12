@@ -1,4 +1,8 @@
 set fish_greeting
+set -g fish_color_command cyan
+set -g fish_color_keyword cyan
+set -g fish_color_param normal
+
 starship init fish | source
 zoxide init fish | source
 
