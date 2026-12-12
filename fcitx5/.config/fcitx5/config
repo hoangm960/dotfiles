@@ -27,8 +27,8 @@ EnumerateGroupBackwardKeys=
 # [Hotkey/DeactivateKeys]
 # 0=Hangul_Romaja
 
-# [Hotkey/AltTriggerKeys]
-# 0=Shift_L
+[Hotkey/AltTriggerKeys]
+0=Shift+Shift_L
 
 # [Hotkey/PrevPage]
 # 0=Up
@@ -81,5 +81,8 @@ EnumerateGroupBackwardKeys=
 
 [Behavior/DisabledAddons]
 0=clipboard
-1=quickphrase
+1=notifications
+2=quickphrase
+3=spell
+4=virtualkeyboard
 
