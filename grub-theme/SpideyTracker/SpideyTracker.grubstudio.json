@@ -1,0 +1,187 @@
+{
+  "format": "grub-studio-project",
+  "version": 1,
+  "savedAt": "2026-12-12T02:09:45.477Z",
+  "document": {
+    "name": "SpideyTracker",
+    "resolution": {
+      "label": "1920x1080 FHD",
+      "width": 1920,
+      "height": 1080,
+      "aspect": "16:9"
+    },
+    "globals": {
+      "titleText": " ",
+      "desktopImage": "spideytracker.png",
+      "desktopColor": "#0B0E14",
+      "terminalFont": "Retro Gaming Regular 20",
+      "terminalBox": "terminal_box_*.png",
+      "desktopImageScaleMethod": "padding",
+      "titleFont": "Retro Gaming Regular 32",
+      "terminalLeft": "86",
+      "terminalTop": "76",
+      "terminalWidth": "1748",
+      "terminalHeight": "855",
+      "terminalBorder": 16
+    },
+    "nodes": [
+      {
+        "id": "__timeout__",
+        "type": "progress_bar",
+        "name": "__timeout__",
+        "transform": {
+          "x": 410,
+          "y": 980,
+          "width": 1100,
+          "height": 60,
+          "anchor": "c",
+          "usePercentage": false
+        },
+        "editorMeta": {
+          "visible": true,
+          "locked": false
+        },
+        "properties": {
+          "text": "@TIMEOUT_NOTIFICATION_MIDDLE@",
+          "font": "Retro Gaming Regular 24",
+          "fg_color": "#43AA6E",
+          "bg_color": "#303432",
+          "border_color": "#4B5563",
+          "text_color": "#E3E2E6",
+          "show_text": true,
+          "bar_style": "progress_bar_*.png",
+          "highlight_style": "progress_bar_hl_*.png",
+          "highlight_overlay": true
+        }
+      },
+      {
+        "id": "header_label_g1jb",
+        "type": "label",
+        "name": "header_label",
+        "transform": {
+          "x": 809,
+          "y": 320,
+          "width": 260,
+          "height": 34,
+          "anchor": "c",
+          "usePercentage": true,
+          "positionMode": "relative",
+          "hasManualWidth": true,
+          "widthMode": "px",
+          "sizeMode": "px",
+          "heightMode": "px"
+        },
+        "editorMeta": {
+          "visible": true,
+          "locked": false
+        },
+        "properties": {
+          "text": "SELECT OS TO START",
+          "font": "Retro Gaming Regular 24",
+          "color": "#000000",
+          "align": "left"
+        }
+      },
+      {
+        "id": "main_menu_vxm0",
+        "type": "boot_menu",
+        "name": "main_menu",
+        "transform": {
+          "x": 534,
+          "y": 432,
+          "width": 866,
+          "height": 460,
+          "anchor": "c",
+          "usePercentage": false
+        },
+        "editorMeta": {
+          "visible": true,
+          "locked": false
+        },
+        "properties": {
+          "item_font": "Retro Gaming Regular 20",
+          "selected_item_font": "inherit",
+          "item_color": "#CE494D",
+          "selected_item_color": "#FFD987",
+          "item_height": 38,
+          "item_padding": 12,
+          "item_spacing": 20,
+          "item_icon_space": 15,
+          "icon_width": 24,
+          "icon_height": 24,
+          "max_items_shown": 0,
+          "menu_pixmap_style": "menu_frame_*.png",
+          "selected_item_pixmap_style": "select_*.png",
+          "item_pixmap_style": "",
+          "icons_dir": "icons/",
+          "scrollbar": false,
+          "scrollbar_frame": "scrollbar_frame_*.png",
+          "scrollbar_thumb": "scrollbar_thumb_*.png",
+          "scrollbar_slice": "east",
+          "scrollbar_width": 16,
+          "scrollbar_thumb_overlay": false,
+          "scrollbar_left_pad": 2,
+          "scrollbar_right_pad": 0,
+          "scrollbar_top_pad": 0,
+          "scrollbar_bottom_pad": 0
+        }
+      }
+    ]
+  },
+  "workspace": {
+    "zoom": 0.76,
+    "panOffset": {
+      "x": 0,
+      "y": 0
+    },
+    "isLayersPanelOpen": false,
+    "grid": {
+      "showGrid": true,
+      "style": "lines",
+      "size": 20,
+      "majorDivision": 5,
+      "contrast": "subtle"
+    },
+    "snap": {
+      "enabled": true,
+      "snapToGrid": true,
+      "snapToObjects": true,
+      "snapToCanvas": true,
+      "threshold": 6
+    }
+  },
+  "assetsManifest": {
+    "styledBoxPatterns": [
+      {
+        "pattern": "menu_frame_*.png",
+        "prefix": "menu_frame",
+        "ext": ".png"
+      },
+      {
+        "pattern": "progress_bar_*.png",
+        "prefix": "progress_bar",
+        "ext": ".png"
+      },
+      {
+        "pattern": "progress_bar_hl_*.png",
+        "prefix": "progress_bar_hl",
+        "ext": ".png"
+      },
+      {
+        "pattern": "select_*.png",
+        "prefix": "select",
+        "ext": ".png"
+      },
+      {
+        "pattern": "terminal_box_*.png",
+        "prefix": "terminal_box",
+        "ext": ".png"
+      }
+    ],
+    "referencedFiles": [
+      "spideytracker.png",
+      "Retro Gaming Regular 20",
+      "Retro Gaming Regular 24"
+    ]
+  }
+}
