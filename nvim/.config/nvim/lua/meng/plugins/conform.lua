@@ -27,14 +27,10 @@ return {
 			markdown = { "prettier" },
 			lua = { "stylua" },
 			python = { "ruff" },
-			java = { "google-java-format" },
 		},
 		formatters = {
 			prettier = {
 				prepend_args = { "--tab-width", "4" },
-			},
-			["google-java-format"] = {
-				append_args = { "--aosp" },
 			},
 		},
 	},
