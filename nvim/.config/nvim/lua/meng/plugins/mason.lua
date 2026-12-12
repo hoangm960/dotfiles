@@ -11,6 +11,32 @@ return {
             html = {
                 filetypes = { "html", "templ", "eruby" },
             },
+            tailwindcss = {
+                filetypes = {
+                    "astro",
+                    "blade",
+                    "css",
+                    "eruby",
+                    "html",
+                    "htmlangular",
+                    "htmldjango",
+                    "javascript",
+                    "javascriptreact",
+                    "less",
+                    "liquid",
+                    "markdown",
+                    "php",
+                    "sass",
+                    "scss",
+                    "stylus",
+                    "svelte",
+                    "templ",
+                    "twig",
+                    "typescript",
+                    "typescriptreact",
+                    "vue",
+                },
+            },
             lua_ls = {
                 settings = {
                     Lua = {
@@ -76,7 +102,9 @@ return {
         })
 
         mason_lspconfig.setup({
-            automatic_enable = true,
+            automatic_enable = {
+                exclude = { "stylua" },
+            },
             ensure_installed = {
                 "ruby_lsp",
                 "rubocop",
@@ -85,7 +113,6 @@ return {
                 "html",
                 "cssls",
                 "tailwindcss",
-                "emmet_ls",
                 "emmet_language_server",
                 "eslint",
                 "ruff",
