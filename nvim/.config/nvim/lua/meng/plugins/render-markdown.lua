@@ -1,5 +1,8 @@
 return {
 	"MeanderingProgrammer/render-markdown.nvim",
 	dependencies = { "nvim-treesitter/nvim-treesitter", "echasnovski/mini.icons" },
-	opts = { latex = { enabled = false } },
+	opts = {
+		latex = { enabled = false },
+		code = { disable = { "mermaid" } },
+	},
 }
