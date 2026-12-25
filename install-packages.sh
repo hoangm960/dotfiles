@@ -60,7 +60,6 @@ sudo pacman -S --needed \
     mise \
     cmake \
     ninja \
-    python-pip \
     mermaid-cli \
     tectonic \
     aws-cli-v2 \
@@ -90,9 +89,7 @@ sudo pacman -S --needed \
     file-roller \
     tesseract \
     tesseract-data-eng \
-    tesseract-data-vie \
-    zbar \
-    img2pdf
+    tesseract-data-vie
 
 if command -v yay &>/dev/null || command -v pacman &>/dev/null; then
     if ! command -v yay &>/dev/null; then
@@ -121,7 +118,6 @@ if command -v yay &>/dev/null || command -v pacman &>/dev/null; then
         localsend-bin \
         zen-browser-bin \
         niri \
-        cava \
         onlyoffice-bin \
         brave-origin-nightly-bin \
         bluevein-bin \
@@ -132,7 +128,6 @@ if command -v yay &>/dev/null || command -v pacman &>/dev/null; then
 
     echo "Installing GUI Tools packages..."
     sudo pacman -S --needed \
-        nwg-look \
         fcitx5-configtool \
         fcitx5-unikey \
         thunar \
