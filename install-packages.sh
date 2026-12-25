@@ -6,6 +6,7 @@ echo "=== Installing packages ==="
 echo "Installing System & Base packages..."
 sudo pacman -S --needed \
     base \
+    base-devel \
     grub \
     intel-ucode \
     sof-firmware \
@@ -14,6 +15,7 @@ sudo pacman -S --needed \
     bluez \
     bluez-utils \
     brightnessctl \
+    iw \
     iwd \
     ntfs-3g \
     sbctl \
@@ -36,7 +38,9 @@ sudo pacman -S --needed \
     fzf \
     tmux \
     git \
-    yazi
+    yazi \
+    jq \
+    unzip
 
 echo "Installing Development packages..."
 sudo pacman -S --needed \
@@ -51,7 +55,17 @@ sudo pacman -S --needed \
     uv \
     npm \
     code \
-    matugen
+    matugen \
+    go \
+    mise \
+    cmake \
+    ninja \
+    python-pip \
+    mermaid-cli \
+    tectonic \
+    aws-cli-v2 \
+    docker \
+    docker-compose
 
 echo "Installing System Tools packages..."
 sudo pacman -S --needed \
@@ -60,6 +74,8 @@ sudo pacman -S --needed \
 echo "Installing Audio packages..."
 sudo pacman -S --needed \
     pipewire \
+    pipewire-alsa \
+    pipewire-jack \
     pipewire-pulse \
     wireplumber \
     pavucontrol
@@ -67,7 +83,9 @@ sudo pacman -S --needed \
 echo "Installing Media & Graphics packages..."
 sudo pacman -S --needed \
     vlc \
+    vlc-plugin-ffmpeg \
     imagemagick \
+    ffmpegthumbnailer \
     imv \
     file-roller \
     tesseract \
@@ -108,7 +126,9 @@ if command -v yay &>/dev/null || command -v pacman &>/dev/null; then
         brave-origin-nightly-bin \
         bluevein-bin \
         yaak \
-        xdg-terminal-exec-git
+        xdg-terminal-exec-git \
+        playwright \
+        mister-download-manager-bin
 
     echo "Installing GUI Tools packages..."
     sudo pacman -S --needed \
@@ -121,6 +141,7 @@ if command -v yay &>/dev/null || command -v pacman &>/dev/null; then
         tumbler \
         fcitx5 \
         noto-fonts \
+        noto-fonts-cjk \
         noto-fonts-emoji \
         ttf-jetbrains-mono-nerd
 
@@ -131,11 +152,14 @@ if command -v yay &>/dev/null || command -v pacman &>/dev/null; then
         nvidia-open \
         nvidia-utils \
         nvidia-settings \
-        xwayland-satellite
+        xwayland-satellite \
+        xdg-desktop-portal-gnome \
+        xdg-desktop-portal-gtk
 fi
 
 echo "Installing Applications..."
 sudo pacman -S --needed \
-    opencode
+    opencode \
+    obsidian
 
 echo "=== Package installation complete ==="
