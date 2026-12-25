@@ -106,17 +106,50 @@ dms setup
 
 ---
 
-## Install Packages Script
+## Install Scripts
 
-After setting up the system, install all packages from this dotfiles:
+Global install (packages + GRUB config/theme):
+
+```bash
+./install.sh
+```
+
+Options:
+
+```bash
+./install.sh --packages-only
+./install.sh --grub-only
+```
+
+Standalone scripts:
 
 ```bash
 ./install-packages.sh
+./install-grub.sh
 ```
 
-The script installs packages from official Arch repos and AUR, grouped by category:
+`install-packages.sh` installs Arch/AUR packages (uses `--needed`; installs `yay` if missing).  
+`install-grub.sh` copies `grub/etc/default/grub`, installs `SpideyTracker` theme, sets `GRUB_THEME`, and rebuilds `grub.cfg` (no `grub-install`).
 
-Uses `--needed` flag - already-installed packages are skipped. Requires yay (installed automatically if missing).
+---
+
+## GRUB Theme
+
+Custom **SpideyTracker** GRUB theme.
+
+![SpideyTracker GRUB theme preview](grub-theme/preview.png)
+
+Install via the main script (copies `grub/etc/default/grub`, installs theme, and rebuilds `grub.cfg`):
+
+```bash
+./install-grub.sh
+```
+
+Theme-only install (does not copy `grub/etc/default/grub`):
+
+```bash
+./grub-theme/install.sh
+```
 
 ---
 
