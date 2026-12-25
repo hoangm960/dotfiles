@@ -119,16 +119,20 @@ Options:
 ```bash
 ./install.sh --packages-only
 ./install.sh --grub-only
+./install.sh --packages-only --with-optional
+./install.sh --packages-only --no-optional
 ```
 
 Standalone scripts:
 
 ```bash
 ./install-packages.sh
+./install-packages.sh --with-optional
+./install-packages.sh --no-optional
 ./install-grub.sh
 ```
 
-`install-packages.sh` installs Arch/AUR packages (uses `--needed`; installs `yay` if missing).  
+`install-packages.sh` installs core Arch/AUR packages (uses `--needed`; installs `yay` if missing), then offers optional categories (`all / select / none`, default: none).  
 `install-grub.sh` copies `grub/etc/default/grub`, installs `SpideyTracker` theme, sets `GRUB_THEME`, and rebuilds `grub.cfg` (no `grub-install`).
 
 ---
