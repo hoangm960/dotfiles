@@ -13,12 +13,6 @@ return {
 			end,
 			desc = "[T]rouble [T]oggle diagnostics (workspace)",
 		},
-		{
-			"<leader>tc",
-			function()
-				Snacks.picker.diagnostics_buffer()
-			end,
-			desc = "[T]rouble [C]urrent buffer diagnostics",
-		},
+		{ "<leader>tc", "<cmd>Trouble diagnostics toggle filter.buf=0<CR>", desc = "[T]rouble [C]urrent" },
 	},
 }
